@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PDF Insight",
+  "description": "An intelligent PDF analyzer that uses Google Gemini to read documents, extract content, and identify the principal pages with key information.",
+  "requestFramePermissions": []
+}
